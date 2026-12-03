@@ -9,3 +9,6 @@ print(a+b)
 
 #multiplying a variable
 print(a*b)
+
+#dividing a variable
+print(a/b)
