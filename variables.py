@@ -15,3 +15,6 @@ print(a/b)
 
 #modulus of a variable
 print(a%b)
+
+#exponent of a variable
+print(a**b)
