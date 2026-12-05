@@ -12,3 +12,6 @@ print(a*b)
 
 #dividing a variable
 print(a/b)
+
+#modulus of a variable
+print(a%b)
