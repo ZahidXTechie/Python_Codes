@@ -9,3 +9,4 @@ while number > 0:
     reverse_num = (reverse_num*10) + remainder
     number = number//10
 print("The reverse number is : ",reverse_num)
+# this code explanation is written in ur notebook dream dont work unless you do book was used for machine learning with python 
