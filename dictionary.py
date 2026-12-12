@@ -1,6 +1,16 @@
-result = {"hindi":90, "English":92, "Maths":95}
-result["English"]=96
-result["physics"]=99
+brothers = {
+    "Zaki":"Restaurant Manager",
+    "Razi": "Neemans Store Manager",
+    "Sameer": "Wholesale store manager",
+    "Zahidh":"Engineering Student"
+}
 
-for key in result:
-    print(key,result[key])
+print(brothers)
+print(len(brothers))
+brothers["Zahidh"]="AI Engineer at Amazon" #this is the update function
+print(brothers)
+print(brothers.items()) #it will print in pairs 
+
+# now we will print the dictionary in formatted manner
+for key,value in brothers.items():
+    print(f"I am {key} and i work as {value}")
