@@ -6,7 +6,7 @@ brothers = {
 }
 
 print(brothers)
-print(len(brothers))
+print(len(brothers)) #it will print the length of dictionary
 brothers["Zahidh"]="AI Engineer at Amazon" #this is the update function
 print(brothers)
 print(brothers.items()) #it will print in pairs 
