@@ -15,7 +15,7 @@ print(random.choice(word))
 # now i will shuffle a list means numbers output will be 
 #jumbled
 print("Before shuffle : ",random1)
-random.shuffle(random1)
+random.shuffle(random1) # it will shuffle the list and give a random output
 print("After shuffle : ",random1)
 
 random.shuffle(a_list)
