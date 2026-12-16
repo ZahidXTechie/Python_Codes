@@ -15,7 +15,7 @@ This repository is a practical learning space for Python fundamentals. It demons
 | **Functions and recursion** | `functions.py`, `lambda.py`, `recursive.py`, `non-recurisve.py`, `factorial.py`, `fibonacci.py` |
 | **Collections and operations** | `data_structures.py`, `dictionary.py`, `tuples.py`, `bitwise.py`, `filter.py` |
 | **Problem-solving exercises** | `average.py`, `prime.py`, `palindrome.py`, `swap.py`, `random_num.py`, `trianlge.py` |
-| **Small applications** | `calculator.py`, `simple_interest.py`, `electricity.py` |
+| **Small applications** | `calculator.py`, `simple_interest.py`, `electricity.py`, `shopping.py` |
 | **Job search example** | `job_search.py` and `jobs.csv` |
 
 ## Features
@@ -24,6 +24,7 @@ This repository is a practical learning space for Python fundamentals. It demons
 - **Beginner-friendly practice:** explore variables, conditions, loops, functions, and common collections.
 - **Problem-solving exercises:** try number, string, and sequence problems such as prime checks and Fibonacci numbers.
 - **Runnable mini programs:** use simple utilities such as a calculator, interest calculator, and electricity bill example.
+- **Shopping cart example:** add and remove items, display the cart, and calculate the updated total with `shopping.py`.
 - **Job search data export:** the optional job search script collects listings and saves them as a CSV file.
 - **Easy to experiment with:** run scripts individually and change their inputs or code to learn by doing.
 
@@ -76,6 +77,14 @@ python job_search.py
 ```
 
 The search settings (such as role, location, and result count) are defined near the top of `job_search.py`. The script writes the returned results to `jobs.csv`.
+
+### Shopping cart example
+
+`shopping.py` demonstrates a simple shopping cart using the `Shopping_Cart` class. It stores item names and prices as tuples, lists the items currently in the cart, calculates the total price, accepts an item name from the user, and removes it if it exists. The displayed list and total are then updated based on the remaining items.
+
+```bash
+python shopping.py
+```
 
 ## How to use this repository
 
