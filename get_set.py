@@ -34,20 +34,25 @@ class Car :
     @model.setter
     def model(self, value):
         
-        if value > 2026:
-            print("Year can't be greater than present year")
-        else:
-            self._model = value
-            print(f"Model year set to {value}")
-
+        if value > 2026 or value < 1886:
+            raise ValueError("Year should be between 1886 to 2026")
+        
+        
+        self._model = value
+           
     def info(self):
         print(f"The car is {self.brand} and model is {self.model}")
 
-c = Car("BMW",2026)
-print(c.model)
-new_model = int(input("Enter the new model year: "))
-c.model = new_model
 
+try:
+    new_model = int(input("Enter the new model year: "))
+
+
+    c = Car("BMW", new_model)
+    c.info()
+except ValueError as e:
+    print(f"\nCould not create car -> {e}")
+    
 """
 so here  we have created a class car and we have created a constructor in it which takes brand 
 and model as arguments

@@ -18,6 +18,7 @@ to be treated as objects of a common superclass.
 This allows for greater flexibility and code reuse, as the same method or function can be used on
 
 """
+from datetime import datetime
 class Car :
     def __init__(self, brand,model):
         self.brand = brand
@@ -29,8 +30,8 @@ class Car :
     
     @model.setter
     def model(self,value):
-            if value >2026:
-                raise ValueError("Year can't be greater than present year")
+            if value > datetime.now().year or value < 1886:
+                raise ValueError("Model year must be between 1886 and 2026")
             self._model = value
 
     def start(self):
@@ -61,4 +62,3 @@ except ValueError as e:
 
 print("\nProgram finished smoothly!")
 
-print(__doc__)
