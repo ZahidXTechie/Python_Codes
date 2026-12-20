@@ -14,6 +14,7 @@ This repository is a practical learning space for Python fundamentals. It demons
 | **Conditions and loops** | `conditionals.py`, `loops.py`, `odd_even.py`, `negative.py`, `three_num.py` |
 | **Functions and recursion** | `functions.py`, `lambda.py`, `recursive.py`, `non-recurisve.py`, `factorial.py`, `fibonacci.py` |
 | **Collections and operations** | `data_structures.py`, `dictionary.py`, `tuples.py`, `bitwise.py`, `filter.py` |
+| **Object-oriented programming** | `oops.py`, `inheritance.py`, `polymorphism.py`, `get_set.py`, `decorators.py` |
 | **Problem-solving exercises** | `average.py`, `prime.py`, `palindrome.py`, `swap.py`, `random_num.py`, `trianlge.py` |
 | **Small applications** | `calculator.py`, `simple_interest.py`, `electricity.py`, `shopping.py` |
 | **Job search example** | `job_search.py` and `jobs.csv` |
@@ -23,6 +24,7 @@ This repository is a practical learning space for Python fundamentals. It demons
 - **Focused examples:** each Python file demonstrates a small topic or task.
 - **Beginner-friendly practice:** explore variables, conditions, loops, functions, and common collections.
 - **Problem-solving exercises:** try number, string, and sequence problems such as prime checks and Fibonacci numbers.
+- **Object-oriented examples:** explore classes, constructors, inheritance, getters and setters, method overriding, and polymorphism.
 - **Runnable mini programs:** use simple utilities such as a calculator, interest calculator, and electricity bill example.
 - **Shopping cart example:** add and remove items, display the cart, and calculate the updated total with `shopping.py`.
 - **Job search data export:** the optional job search script collects listings and saves them as a CSV file.
@@ -77,6 +79,22 @@ python job_search.py
 ```
 
 The search settings (such as role, location, and result count) are defined near the top of `job_search.py`. The script writes the returned results to `jobs.csv`.
+
+### Vehicle polymorphism example
+
+`polymorphism.py` demonstrates Object-Oriented Programming with an electric vehicle:
+
+- `Car` stores a brand and model year.
+- The `model` property validates that the year is not greater than 2026.
+- `Electric_Car` inherits from `Car` and adds a battery capacity.
+- The electric car overrides `start()` and calls the parent implementation with `super()`.
+- A `try`/`except` block handles invalid model years without crashing the program.
+
+Run the program and enter a brand name, model year, and battery capacity:
+
+```bash
+python polymorphism.py
+```
 
 ### Shopping cart example
 
