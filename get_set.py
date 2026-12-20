@@ -49,7 +49,10 @@ new_model = int(input("Enter the new model year: "))
 c.model = new_model
 
 """
-so here  we have created a class car and we have created a constructor in it which takes brand and model as arguments
+so here  we have created a class car and we have created a constructor in it which takes brand 
+and model as arguments
 we have created a getter method for model which returns the value of model and we have created a
-    setter method for model which checks if the value of model is greater than 2026 or not if it is greater than 2026 it will print a message that year can't be greater than present year otherwise it will set the value of model to the given value and print a message that model year set to the given value
+setter method for model which checks if the value of model is greater than 2026 or not
+if it is greater than 2026 it will print a message that year can't be greater than present year otherwise
+it will set the value of model to the given value and print a message that model year set to the given value
 """
